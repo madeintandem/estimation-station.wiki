@@ -6,5 +6,5 @@
 
 * Consensus
   1. If consensus isn't reached, keep the previous votes visible but reset voting to attempt to reach consensus:
-    * Restrict voting to the numbers used in the first round?
+      * Restrict voting to the numbers used in the first round?
   2. alternatively (or along with?) allow an override to dismiss need to vote again and just update after meat-space discussion
